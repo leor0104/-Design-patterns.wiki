@@ -1,3 +1,4 @@
+# El patrón Factory Method en Kotlin
 El patrón Factory es un patrón de diseño que pertenece a la categoría de los patrones creacionales y nos ayuda a crear distintos objetos sin exponer la lógica de su creación gracias a la implementación de una interfaz común.
 ## Estructura del patrón Factory
 La estructura del patrón Factory comprende las siguientes clases:
