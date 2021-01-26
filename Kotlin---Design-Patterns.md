@@ -1,4 +1,4 @@
-Los patrones dentro de este lenguaje son los siguientes: 
+Los patrones  de diseño que encontramos en este lenguaje son los siguientes: 
 
 Patrones Creacionales: El objetivo de estos patrones es facilitarnos la vida a la hora de crear instancias.
 
