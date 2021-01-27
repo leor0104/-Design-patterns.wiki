@@ -4,5 +4,7 @@ El patrón Factory es un patrón de diseño que pertenece a la categoría de los
 La estructura del patrón Factory comprende las siguientes clases:
 
 **Clase Factory:** Nos crea el producto que necesitamos.
+
 **Clase Producto Concreto:** Implementa la interfaz Producto y desarrolla su método con la lógica correspondiente.
+
 **Interfaz del Producto:** Contiene los métodos comunes que van a reunir los productos concretos
