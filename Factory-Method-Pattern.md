@@ -9,7 +9,7 @@ El libro GoF (The Gang of Four) define la intención del Factory Method como:
 
 Los jugadores del patrón Factory Method que muestra el diagrama anterior son:
 
-> **Producto (documento):** Define la interfaz de objetos que crea el método de fábrica.
+> **Producto (document):** Define la interfaz de objetos que crea el método de fábrica.
 
 > **ConcreateProduct (DrawingDocument, WordDocument):** Implemente la interfaz del producto.
 
