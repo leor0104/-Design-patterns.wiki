@@ -22,7 +22,7 @@ Las clases de decorador de topping de miel y decorador de topping de nueces son 
 
 Los participantes del patrón Decorador que se muestra en el diagrama anterior son:
 
-> **Component (Ice Cream): **Define la interfaz para los objetos cuyas responsabilidades se les pueden agregar de forma dinámica.
+> **Component (Ice Cream): ** Define la interfaz para los objetos cuyas responsabilidades se les pueden agregar de forma dinámica.
 
 > **ConcreateComponent (Vanilla Ice cream, Strawberry Ice cream, Chocolate Ice cream):** Define un objeto al que se pueden adjuntar responsabilidades adicionales.
 
