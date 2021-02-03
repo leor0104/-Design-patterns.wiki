@@ -4,7 +4,7 @@ Aquí la interfaz de conversión de moneda (Targert) y su subclase CurrencyToDol
 
 
 CurrencyToEuroConverter asume un papel de adaptado
-```Java
+```Kotlin
 class CurrencyToEuroConverter{
 ```
 `class CurrencyToEuroConverter{`
