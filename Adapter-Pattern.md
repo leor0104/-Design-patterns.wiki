@@ -10,3 +10,21 @@ El patrón de adaptador en esta situación puede asumir un papel principal al de
 
 La nueva clase, la interfaz del cliente y la nueva biblioteca se denominan Adapter, Target y Adaptee respectivamente. El siguiente diagrama UML muestra la estructura del patrón del adaptador
 ![](https://narbase.com/wp-content/uploads/2020/06/Untitled-Document12-768x318.png)
+
+> **Target:**
+
+> Define la interfaz específica del dominio que utiliza el Cliente.
+
+> **Adaptee:**
+
+> Define una interfaz existente que necesita adaptarse.
+
+> **Adapter:**
+
+> Adapta la interfaz de Adaptee a la interfaz de Target.
+
+En realidad, el ejemplo anterior describe un tipo de adaptador, un adaptador de clase que hereda la interfaz adaptee y la adapta a la interfaz de destino, hay otro tipo llamado adaptador de objeto que define un objeto adaptado y lo usa sin necesidad de heredar ninguna clase adaptee. Cada tipo tiene sus pros y sus contras. Un adaptador de clase tiene la capacidad de anular el comportamiento de Adaptee ya que es una subclase de Adaptee pero, por otro lado, restringe la clase principal de adaptación, y sus subclases necesitarán otros adaptadores para trabajar con ellos. Viceversa, un adaptador de objeto puede funcionar con Adaptee y todas sus subclases y tiene la capacidad de agregarles funcionalidad a la vez, pero al mismo tiempo no puede anular el comportamiento de Adaptee, por lo que no hay un tipo mejor, solo depende de su situación y lo que necesita y qué idioma utiliza.
+
+El siguiente diagrama ilustra la estructura del adaptador de objetos
+
+![](https://narbase.com/wp-content/uploads/2020/06/Untitled-Document13-700x335.png)
