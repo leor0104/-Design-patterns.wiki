@@ -5,7 +5,7 @@ Como puede ver, **ToppingDecortor** tiene el tipo **IceCream** como Componente, 
 
 Aquí tenemos un completo programa de trabajo basado en el UML de la heladería después de aplicar el patrón decorador.
 
-La   clase **IceCream** es una clase abstracta con la función abstracta  _getDescription ()_ , por lo que cualquier otra clase que la herede tiene que implementarla.
+La   clase **IceCream** es una clase abstracta con la función abstracta  _getDescription()_ , por lo que cualquier otra clase que la herede tiene que implementarla.
 
 ```Kotlin
  clase  abstracta IceCream {
