@@ -1,16 +1,19 @@
 # Patrón Factory Method en Kotlin
 
-El libro GoF define la intención del método de fábrica como:
+El libro GoF (The Gang of Four) define la intención del Factory Method como:
 
 > Defina una interfaz para crear un objeto, pero deje que las subclases decidan qué clase instanciar. El método de fábrica permite que una clase difiera la instanciación a subclases.
 
-Supongamos que desea crear aplicaciones que presenten varios documentos al usuario que se puedan utilizar en una interfaz gráfica de usuario. Empiece por crear una aplicación que se ocupe de dibujar documentos. Luego, desea crear un documento de Word, pero todo su código base está acoplado con el documento de dibujo, por lo que debe agregarle cambios. Luego, desea crear otro tipo de documento y necesitará más cambios y pronto las cosas se complicarán.
+Estructura del patrón Factory
 
-Así que vamos a abstraer las clases **Aplication** y **Document** . La clase Aplication será responsable de administrar los documentos y crearlos según sea necesario, por ejemplo, cuando el usuario selecciona de un menú para abrir un documento o crear uno nuevo.
+![](https://narbase.com/wp-content/uploads/2020/06/FactoryMethodPatternStructure.png)
 
-Y cada documento que se creará será una subclase de la clase abstracta **Document**. La instanciación de cada subclase de documento es específica de la aplicación. Esto significa que los documentos de dibujo se tratarán con la aplicación de dibujo y los documentos de Word se tratarán con la aplicación de Word, etc.
+Los jugadores del patrón Factory Method que muestra el diagrama anterior son:
 
-Cuando el cliente, que es la GUI, le pide a la clase de **Aplication** que cree un nuevo documento, la clase de aplicación no tiene idea de qué tipo de documento crear. Pero el cliente debe crear instancias de clases, pero solo conoce las clases abstractas, que no se pueden instanciar.
+> **Producto (documento):** Define la interfaz de objetos que crea el método de fábrica.
+> **ConcreateProduct (DrawingDocument, WordDocument):** Implemente la interfaz del producto.
+> **Creador (aplication):** Declara el método de fábrica en el que devuelve un objeto de tipo Producto.
+> **ConcreatCreator (DrawingApplication, WordApplication):** Reemplace el método de fábrica para devolver una instancia de ConcreateProduct.
 
-Pero aquí viene el patrón del Método de Fábrica para el rescate. Encapsula el conocimiento para crear la subclase de documento adecuada para cada aplicación específica y saca este conocimiento de la GUI.
+El Creador difiere la definición del método de fábrica a sus subclases para que el método de fábrica devuelva una instancia del ConcreateProduct apropiado.
 
