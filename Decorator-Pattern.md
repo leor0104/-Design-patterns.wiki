@@ -26,7 +26,7 @@ Los participantes del patrón Decorador que se muestra en el diagrama anterior s
 
 > **ConcreateComponent (Vanilla Ice cream, Strawberry Ice cream, Chocolate Ice cream):** Define un objeto al que se pueden adjuntar responsabilidades adicionales.
 
-> D**ecorator (Topping decorator):** El decorador mantiene una referencia a un objeto Componente y define una interfaz que se ajusta a la interfaz del Componente.
+> **Decorator (Topping decorator):** El decorador mantiene una referencia a un objeto Componente y define una interfaz que se ajusta a la interfaz del Componente.
 
 > **ConcreateDecorator (Honey topping decorator, Nuts topping decorator):** Agregar responsabilidades al componente.
 
