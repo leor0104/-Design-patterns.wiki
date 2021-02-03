@@ -2,7 +2,7 @@
 
 El libro GoF (The Gang of Four) define la intención del Factory Method como:
 
-> Defina una interfaz para crear un objeto, pero deje que las subclases decidan qué clase instanciar. El método de fábrica permite que una clase difiera la instanciación a subclases.
+> Defina una interfaz para crear un objeto, pero deje que las subclases decidan qué clase instanciar. El Factory Method permite que una clase difiera la instanciación a subclases.
 
 ## Estructura del patrón Factory
 ![](https://narbase.com/wp-content/uploads/2020/06/FactoryMethodPatternStructure.png)
