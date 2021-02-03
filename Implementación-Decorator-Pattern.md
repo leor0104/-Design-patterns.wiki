@@ -26,9 +26,7 @@ abstracta  clase  ToppingDecorator (): IceCream () {
      anulación diversión getDescription () = iceCream.getDescription () + addTopping ()
      anulación diversión addTopping () = "Con cobertura de miel &" 
 } clase NutsToppingDecorator ( private val iceCream: IceCream): ToppingDecorator () {
-     anular diversión getDescription
-
-      
+     anular diversión getDescription    
 
     () = iceCream.getDescription () + addTopping ()
      anula la  diversión  addTopping () = "Con cobertura de nueces &" 
@@ -46,11 +44,6 @@ Código Completo:
      override fun getDescription () = "Helado de chocolate" 
 } clase abstracta
 
-   
-
-   
-
-   
 
   ToppingDecorator (): IceCream () {
      abstracta  diversión  addTopping (): String 
@@ -59,8 +52,7 @@ Código Completo:
      anulación diversión addTopping () = "Con cobertura de miel &" 
 } clase NutsToppingDecorator ( private val iceCream: IceCream): ToppingDecorator () {
      anular diversión getDescription
-
-      
+  
 
     () = IceCream.getDescription () + addTopping ()
      anulación  diversión  addTopping () = "con el desmoche de frutos secos y" 
@@ -69,8 +61,6 @@ Código Completo:
      val vanillaIceCreamWithHoneyToppingDescription = vanillaIceCreamWithHoneyTopping.getDescription () 
     println ( " Usted ordenó: $ {vanillaIceCreamWithHoneyToppingDescription.trimEnd ('&')} " ) val strawberryCreamWithNutsTopping = NutsToppingDecorator (StrawberryIceCream ())
      val strawberryCreamWithNutsToppingDescription = strawberryCreamWithNutsTopping.getDescription ()
-
- 
 
     
     System.out.println ( "Usted ordenó: strawberryCreamWithNutsToppingDescription.trimEnd {$ ( '&')}" ) val chocolateIceCreamWithHoneyAndNutsTopping = NutsToppingDecorator (HoneyToppingDecorator (ChocolateIceCream ()))
