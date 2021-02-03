@@ -16,7 +16,8 @@ class CurrencyToDollarConverter: CurrencyConverter{
 
 CurrencyToEuroConverter asume un papel de adaptado
 
-```class CurrencyToEuroConverter{
+```
+class CurrencyToEuroConverter{
     fun convertCurrency(isoCode: String){
         console.log("Euro currency")
     }
