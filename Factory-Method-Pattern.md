@@ -17,5 +17,5 @@ Los jugadores del patrón Factory Method que muestra el diagrama anterior son:
 
 > **ConcreatCreator (DrawingApplication, WordApplication):** Reemplace el método de fábrica para devolver una instancia de ConcreateProduct.
 
-El Creador difiere la definición del método de fábrica a sus subclases para que el método de fábrica devuelva una instancia del ConcreateProduct apropiado.
+El Creator difiere la definición del método de fábrica a sus subclases para que el método de fábrica devuelva una instancia del ConcreateProduct apropiado.
 
