@@ -32,11 +32,11 @@ Aquí nuestro adaptador
 `}`
 
 `fun main() {`
-    val currencyToDollarConverter = CurrencyToDollarConverter()`
-    currencyToDollarConverter.convertCurrency("Country name")`
+    `val currencyToDollarConverter = CurrencyToDollarConverter()`
+    `currencyToDollarConverter.convertCurrency("Country name")`
 
-    val currencyToEuroConverter = CurrencyToEuroConverter()`
-    val currencyConverterAdapter = CurrencyConverterAdapter(currencyToEuroConverter)`
+    `val currencyToEuroConverter = CurrencyToEuroConverter()`
+    `val currencyConverterAdapter = CurrencyConverterAdapter(currencyToEuroConverter)`
     `currencyConverterAdapter.convertCurrency("Country name")`
 `}`
 
