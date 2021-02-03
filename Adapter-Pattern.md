@@ -7,3 +7,6 @@ Si tenemos una aplicación que convierte cualquier moneda a USD y necesitamos us
 
 El patrón de adaptador en esta situación puede asumir un papel principal al definir una clase que hereda la interfaz del cliente y la nueva biblioteca para que sea compatible con cada una de ellas y será responsable de cualquier traducción y conversión necesaria entre el cliente y la nueva biblioteca. Entonces tomará la solicitud del cliente y preparará el código ISO de la moneda del país solicitado y lo pasará a la biblioteca. Por lo tanto, esta clase envuelve la nueva biblioteca y agrega su característica al cliente sin que ninguna parte sepa lo que está sucediendo.
 ## Estructura del patrón Adapter
+
+La nueva clase, la interfaz del cliente y la nueva biblioteca se denominan Adapter, Target y Adaptee respectivamente. El siguiente diagrama UML muestra la estructura del patrón del adaptador
+![](https://narbase.com/wp-content/uploads/2020/06/Untitled-Document12-768x318.png)
