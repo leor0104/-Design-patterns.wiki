@@ -4,7 +4,9 @@ Aquí la interfaz de conversión de moneda (Targert) y su subclase CurrencyToDol
 
 
 CurrencyToEuroConverter asume un papel de adaptado
-
+```Java
+class CurrencyToEuroConverter{
+```
 `class CurrencyToEuroConverter{`
     `fun convertCurrency(isoCode: String){`
         `console.log("Euro currency")`
