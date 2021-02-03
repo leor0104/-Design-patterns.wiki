@@ -1,0 +1,1 @@
+# Patrón Decorator en Kotlin
