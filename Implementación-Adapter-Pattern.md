@@ -16,7 +16,7 @@ class CurrencyToDollarConverter: CurrencyConverter{
 
 CurrencyToEuroConverter asume un papel de adaptado
 
-```
+```Kotlin
 class CurrencyToEuroConverter{
     fun convertCurrency(isoCode: String){
         console.log("Euro currency")
@@ -25,25 +25,25 @@ class CurrencyToEuroConverter{
 ```
 
 Aquí nuestro adaptador
+```Kotlin
+class CurrencyConverterAdapter(private val currencyToEuroConverter: CurrencyToEuroConverter): CurrencyConverter{
+    override fun convertCurrency(countryName: String) {
+        val currencyIsoCode = getCurrencyIsoCode()
+        currencyToEuroConverter.convertCurrency(currencyIsoCode)
+    }
 
-`class CurrencyConverterAdapter(private val currencyToEuroConverter: CurrencyToEuroConverter): CurrencyConverter{`
-    `override fun convertCurrency(countryName: String) {`
-        `val currencyIsoCode = getCurrencyIsoCode()`
-        `currencyToEuroConverter.convertCurrency(currencyIsoCode)`
-    `}`
+    private fun getCurrencyIsoCode(): String = "This is ISO code"
+}
 
-    `private fun getCurrencyIsoCode(): String = "This is ISO code"`
-`}`
+fun main() {
+    val currencyToDollarConverter = CurrencyToDollarConverter()
+    currencyToDollarConverter.convertCurrency("Country name")
 
-`fun main() {`
-    `val currencyToDollarConverter = CurrencyToDollarConverter()`
-    `currencyToDollarConverter.convertCurrency("Country name")`
-
-    `val currencyToEuroConverter = CurrencyToEuroConverter()`
-    `val currencyConverterAdapter = CurrencyConverterAdapter(currencyToEuroConverter)`
-    `currencyConverterAdapter.convertCurrency("Country name")`
-`}`
-
+    val currencyToEuroConverter = CurrencyToEuroConverter()
+    val currencyConverterAdapter = CurrencyConverterAdapter(currencyToEuroConverter)
+    currencyConverterAdapter.convertCurrency("Country name")
+}
+```
 La salida será la siguiente:
 
 > `Dollar Currency`
