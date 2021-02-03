@@ -50,7 +50,7 @@ interfaz Documento {
      anular fun createDocument () = WordDocument () 
 }
 ```
-Para el parámetro **documentType** de la función _getApplicationDocument() _es de tipo **DocumentType**, que es una clase de enumeración que se utilizará para determinar qué documento de aplicación obtener.
+Para el parámetro **documentType** de la función _getApplicationDocument()_ es de tipo **DocumentType**, que es una clase de enumeración que se utilizará para determinar qué documento de aplicación obtener.
 
 ```Kotlin
 enum  class  DocumentType {Drawing, Word}
