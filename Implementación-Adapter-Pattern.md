@@ -2,15 +2,15 @@ Tomemos nuestro ejemplo de conversor de moneda e impleméntelo usando el lenguaj
 
 Aquí la interfaz de conversión de moneda (Targert) y su subclase CurrencyToDollarConverter
 
-`interface CurrencyConverter{`
-    `fun convertCurrency(countryName: String)`
-`}`
+> interface CurrencyConverter{
+>     fun convertCurrency(countryName: String)
+> }
 
-`class CurrencyToDollarConverter: CurrencyConverter{`
-    `override fun convertCurrency(countryName: String) {`
-        `console.log("Dollar Currency")`
-    `}`
-`}`
+> class CurrencyToDollarConverter: CurrencyConverter{
+>     override fun convertCurrency(countryName: String) {
+>         console.log("Dollar Currency")
+>     }
+> }
 
 CurrencyToEuroConverter asume un papel de adaptado
 
