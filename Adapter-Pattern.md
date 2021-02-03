@@ -1,4 +1,4 @@
-# El patrón Adapter en Kotlin
+# Patrón Adapter en Kotlin
 ¡El patrón del adaptador es básicamente un adaptador! En la vida real usamos adaptadores para conectar entre dos objetos cuando necesitamos sacar ventaja de uno de ellos y no es compatible con el segundo, por ejemplo el adaptador que solía conectar entre enchufe y enchufe con diferente diseño. Ahora veamos el adaptador en el mundo del software. The Gang of Four define la intención del adaptador en el libro de patrones de diseño como:
 > Convierta la interfaz de una clase en otra interfaz que esperan los clientes. El adaptador permite que las clases trabajen juntas que de otra manera no podrían debido a interfaces incompatibles.
 De acuerdo con esta definición, si su cliente trata con clases que tienen una interfaz específica y necesita usar una clase existente con una interfaz diferente que no es compatible con el cliente, entonces puede usar la clase de adaptador para envolver la clase existente y hacerla compatible. con el cliente sin realizar ningún cambio en la clase existente o el cliente. Para ilustrar, veamos un ejemplo.
