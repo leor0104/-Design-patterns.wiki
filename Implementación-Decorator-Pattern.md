@@ -1,4 +1,5 @@
 Basándonos en la estructura del   patrón Decorator , decoremos nuestro helado. Apliquemos el patrón del decorador para resolver el problema de nuestra heladería y agreguemos un par de funciones para convertirlo en un ejemplo completo.
+
 ![](https://narbase.com/wp-content/uploads/2020/07/decorator-ice-cream-example-2.png)
 
 Como puede ver, **ToppingDecortor** tiene el tipo **IceCream** como Componente, que es **IceCream** , también **HoneyToppingDecorator** y **NutsToppingDecorator** tienen una referencia al objeto de **IceCream** . Los decoradores tienen operaciones adicionales que realizar.
