@@ -5,13 +5,16 @@ Aquí la interfaz de conversión de moneda (Targert) y su subclase CurrencyToDol
 
 CurrencyToEuroConverter asume un papel de adaptado
 ```Kotlin
-class CurrencyToEuroConverter{
+interface CurrencyConverter{
+    fun convertCurrency(countryName: String)
+}
+
+class CurrencyToDollarConverter: CurrencyConverter{
+    override fun convertCurrency(countryName: String) {
+        console.log("Dollar Currency")
+    }
+}
 ```
-`class CurrencyToEuroConverter{`
-    `fun convertCurrency(isoCode: String){`
-        `console.log("Euro currency")`
-    `}`
-`}`
 
 Aquí nuestro adaptador
 
