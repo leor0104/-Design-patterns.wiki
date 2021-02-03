@@ -9,13 +9,13 @@ El libro GoF (The Gang of Four) define la intención del Factory Method como:
 
 Los jugadores del patrón Factory Method que muestra el diagrama anterior son:
 
-> **Producto (document):** Define la interfaz de objetos que crea el método de fábrica.
+> **Producto (document):** Define la interfaz de objetos que crea el Factory Method.
 
 > **ConcreateProduct (DrawingDocument, WordDocument):** Implemente la interfaz del producto.
 
-> **Creador (aplication):** Declara el método de fábrica en el que devuelve un objeto de tipo Producto.
+> **Creador (aplication):** Declara el Factory Method en el que devuelve un objeto de tipo Producto.
 
-> **ConcreatCreator (DrawingApplication, WordApplication):** Reemplace el método de fábrica para devolver una instancia de ConcreateProduct.
+> **ConcreatCreator (DrawingApplication, WordApplication):** Reemplace el Factory Method para devolver una instancia de ConcreateProduct.
 
-El Creator difiere la definición del método de fábrica a sus subclases para que el método de fábrica devuelva una instancia del ConcreateProduct apropiado.
+El Creator difiere la definición del Factory Method a sus subclases para que el Factory Method devuelva una instancia del ConcreateProduct apropiado.
 
