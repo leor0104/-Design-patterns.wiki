@@ -70,7 +70,9 @@ Código Completo:
 ```
 The output will be:
 > You ordered: Vanilla ice cream With honey topping 
+
 > You ordered: Strawberry ice cream With nuts topping 
+
 > You ordered: Chocolate ice cream With honey topping & With nuts topping 
 
 Como puede ver, puede mezclar decoradores como desee para lograr los resultados deseados. En el primer pedido, cuando el cliente solicita helado de vainilla con cobertura de miel, la función  _getDescription()_  en la   clase **HoneyToppingDecorator** reenvía la solicitud al   objeto **IceCream** primero y luego agrega la responsabilidad adicional, que en nuestro caso es la cobertura.
