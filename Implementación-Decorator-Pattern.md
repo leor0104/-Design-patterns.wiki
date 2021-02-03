@@ -18,3 +18,66 @@ La   clase **IceCream** es una clase abstracta con la función abstracta  _getDe
      override fun getDescription () = "Helado de chocolate" 
 }
 ```
+Aquí tenemos el decorador **ToppingDecorator** que hereda de **IceCream**.
+```Kotlin
+abstracta  clase  ToppingDecorator (): IceCream () {
+     abstracta  diversión  addTopping (): String 
+} clase HoneyToppingDecorator ( privada val helado: IceCream): ToppingDecorator () {
+     anulación diversión getDescription () = iceCream.getDescription () + addTopping ()
+     anulación diversión addTopping () = "Con cobertura de miel &" 
+} clase NutsToppingDecorator ( private val iceCream: IceCream): ToppingDecorator () {
+     anular diversión getDescription
+
+      
+
+    () = iceCream.getDescription () + addTopping ()
+     anula la  diversión  addTopping () = "Con cobertura de nueces &" 
+}
+```
+Código Completo: 
+```Kotlin
+ clase  abstracta IceCream {
+     abstract  fun  getDescription (): String 
+} clase VanillaIceCream : IceCream () {
+     anular diversión getDescription () = "Helado de vainilla" 
+} clase StrawberryIceCream : IceCream () {
+     anular diversión getDescription () = "Helado de fresa" 
+} class ChocolateIceCream : IceCream () {
+     override fun getDescription () = "Helado de chocolate" 
+} clase abstracta
+
+   
+
+   
+
+   
+
+  ToppingDecorator (): IceCream () {
+     abstracta  diversión  addTopping (): String 
+} clase HoneyToppingDecorator ( privada val helado: IceCream): ToppingDecorator () {
+     anulación diversión getDescription () = iceCream.getDescription () + addTopping ()
+     anulación diversión addTopping () = "Con cobertura de miel &" 
+} clase NutsToppingDecorator ( private val iceCream: IceCream): ToppingDecorator () {
+     anular diversión getDescription
+
+      
+
+    () = IceCream.getDescription () + addTopping ()
+     anulación  diversión  addTopping () = "con el desmoche de frutos secos y" 
+} diversión principal () {
+     val vanillaIceCreamWithHoneyTopping = HoneyToppingDecorator (VanillaIceCream ())
+     val vanillaIceCreamWithHoneyToppingDescription = vanillaIceCreamWithHoneyTopping.getDescription () 
+    println ( " Usted ordenó: $ {vanillaIceCreamWithHoneyToppingDescription.trimEnd ('&')} " ) val strawberryCreamWithNutsTopping = NutsToppingDecorator (StrawberryIceCream ())
+     val strawberryCreamWithNutsToppingDescription = strawberryCreamWithNutsTopping.getDescription ()
+
+ 
+
+    
+    System.out.println ( "Usted ordenó: strawberryCreamWithNutsToppingDescription.trimEnd {$ ( '&')}" ) val chocolateIceCreamWithHoneyAndNutsTopping = NutsToppingDecorator (HoneyToppingDecorator (ChocolateIceCream ()))
+     val chocolateIceCreamWithHoneyAndNutsToppingDescription chocolateIceCreamWithHoneyAndNutsTopping.getDescription = () 
+    System.out.println ( " Usted ordenó: $ {chocolateIceCreamWithHoneyAndNutsToppingDescription.trimEnd ('&')} " ) 
+}
+```
+Como puede ver, puede mezclar decoradores como desee para lograr los resultados deseados. En el primer pedido, cuando el cliente solicita helado de vainilla con cobertura de miel, la función  _getDescription()_  en la   clase **HoneyToppingDecorator** reenvía la solicitud al   objeto **IceCream** primero y luego agrega la responsabilidad adicional, que en nuestro caso es la cobertura.
+
+Entonces, como recapitulación, el   patrón **Decorator** nos permite adjuntar responsabilidades adicionales (Topping) a un objeto (objeto IceCream) de forma dinámica sin la necesidad de subclasificar **IceCream** para extender su funcionalidad.
