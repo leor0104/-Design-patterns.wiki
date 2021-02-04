@@ -13,3 +13,9 @@ Un enfoque basado en tablas para diseñar máquinas de estados finitos hace un b
 La interfaz de la máquina de estado está encapsulada en la clase "envoltorio" (wrapper). La interfaz de la jerarquía de wrappee refleja la interfaz del wrapper con la excepción de un parámetro adicional. El parámetro adicional permite que las clases derivadas de wrappee vuelvan a llamar a la clase contenedora según sea necesario. La complejidad que, de otro modo, arrastraría hacia abajo a la clase contenedora, está perfectamente compartimentada y encapsulada en una jerarquía polimórfica a la que delega el objeto contenedor.
 
 ![](https://sourcemaking.com/files/v2/content/patterns/State1.png)
+
+> **Context:** Se refiere a la **State** interfaz para realizar un comportamiento específico del estado (_state.operation()_) y es independiente de cómo se implementa el comportamiento. Mantiene una referencia (state) a su Stateobjeto actual.
+
+> **State:** Para todos los estados posibles, define una interfaz común para realizar un comportamiento específico del estado.
+
+> **State1, State2:** Implemente la Stateinterfaz para cada estado.
