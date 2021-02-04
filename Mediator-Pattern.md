@@ -19,7 +19,7 @@ Entonces, podemos entender muy rápidamente que los objetos están desacoplados.
 
 En el diagrama UML anterior, podemos identificar a los siguientes participantes:
 
-> **Mediator:** Define la interfaz que utilizan los objetos Colega para comunicarse
+> **Mediator:** Define la interfaz que utilizan los objetos Colleague para comunicarse
 
 > **Colleague:** Define la clase abstracta que tiene una única referencia al Mediador
 
