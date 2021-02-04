@@ -31,4 +31,4 @@ Como podemos ver, los objetos Colega no se refieren directamente entre sí. En c
 
 En consecuencia, **ConcreteColleague1** y **ConcreteColleague2** se pueden reutilizar más fácilmente.
 
-Además, en caso de que necesitemos cambiar la forma en que los objetos Colega trabajan juntos, solo tenemos que modificar la lógica de **ConcreteMediator** o podemos crear una nueva implementación del Mediador.
+Además, en caso de que necesitemos cambiar la forma en que los objetos Colega trabajan juntos, solo tenemos que modificar la lógica de **ConcreteMediator** o podemos crear una nueva implementación del **Mediator**.
