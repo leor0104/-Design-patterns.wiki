@@ -15,16 +15,16 @@ Entonces, podemos entender muy rápidamente que los objetos están desacoplados.
 
 ## Estructura del patrón Mediator
 
-![](https://narbase.com/wp-content/uploads/2020/07/decorator-pattern-structure.png)
+![](https://www.baeldung.com/wp-content/uploads/2019/03/mediator.png)
 
-Los participantes del patrón Decorador que se muestra en el diagrama anterior son:
+En el diagrama UML anterior, podemos identificar a los siguientes participantes:
 
-> **Component (Ice Cream):** Define la interfaz para los objetos cuyas responsabilidades se les pueden agregar de forma dinámica.
+Mediator: Define la interfaz que utilizan los objetos Colega para comunicarse
 
-> **ConcreateComponent (Vanilla Ice cream, Strawberry Ice cream, Chocolate Ice cream):** Define un objeto al que se pueden adjuntar responsabilidades adicionales.
+Colleague: Define la clase abstracta que tiene una única referencia al Mediador
 
-> **Decorator (Topping decorator):** El decorador mantiene una referencia a un objeto Componente y define una interfaz que se ajusta a la interfaz del Componente.
+ConcreteMediator: Encapsula la lógica de interacción entre los objetos Colleague
 
-> **ConcreateDecorator (Honey topping decorator, Nuts topping decorator):** Agregar responsabilidades al componente.
+ConcreteColleague1 y ConcreteColleague2: Se comunican solo a través del Mediador
 
-El decorador reenvía solicitudes a su objeto Componente y puede realizar operaciones adicionales antes y después de reenviar la solicitud.
+Como podemos ver, los objetos Colega no se refieren directamente entre sí. En cambio, toda la comunicación la realiza el Mediador .
