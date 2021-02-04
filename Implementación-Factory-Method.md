@@ -93,6 +93,6 @@ interfaz Documento {
 ```
 La salida será la siguiente:
 
-> Este es un documento de dibujo 
+> Este es un documento de Drawing 
 
 > Este es un documento de Word
