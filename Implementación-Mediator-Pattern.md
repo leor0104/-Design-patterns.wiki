@@ -4,9 +4,7 @@ Ahora que tenemos una idea clara de la teoría, veamos un ejemplo para comprende
 
 El controlador de tráfico aéreo (ATC) es un mediador entre vuelos. Ayuda en la comunicación entre vuelos y coordina / controla el aterrizaje y el despegue.
 
-No es necesario que dos vuelos interactúen directamente y no hay dependencia entre ellos. Esta dependencia la resuelve el mediador ATC.
-
-Si ATC no está allí, todos los vuelos tienen que interactuar entre sí y la gestión del espectáculo será muy difícil y las cosas pueden salir mal.
+Código de implementación:
 
 ```Kotlin
 interface Command {
@@ -48,7 +46,12 @@ interface IATCMediator {
     fun registerFlight(flight: Flight)
     fun setLandingStatus(status: Boolean)
 }
+```
+No es necesario que dos vuelos interactúen directamente y no hay dependencia entre ellos. Esta dependencia la resuelve el mediador ATC.
 
+Si ATC no está allí, todos los vuelos tienen que interactuar entre sí y la gestión del espectáculo será muy difícil y las cosas pueden salir mal.
+
+```Kotlin
 class ATCMediator : IATCMediator {
     private var flight: Flight? = null
     private var runway: Runway? = null
