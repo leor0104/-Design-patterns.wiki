@@ -25,6 +25,6 @@ En el diagrama UML anterior, podemos identificar a los siguientes participantes:
 
 > **ConcreteMediator:** Encapsula la lógica de interacción entre los objetos Colleague
 
-**> ConcreteColleague1 y ConcreteColleague2: **Se comunican solo a través del Mediador
+> **ConcreteColleague1 y ConcreteColleague2:** Se comunican solo a través del Mediator
 
 Como podemos ver, los objetos Colega no se refieren directamente entre sí. En cambio, toda la comunicación la realiza el Mediador .
