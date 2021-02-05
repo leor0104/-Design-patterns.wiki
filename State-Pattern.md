@@ -14,7 +14,7 @@ La interfaz de la máquina de estado está encapsulada en la clase "envoltorio" 
 
 ![](https://sourcemaking.com/files/v2/content/patterns/State1.png)
 
-> **Context:** Se refiere a la **State** interfaz para realizar un comportamiento específico del estado (_state.operation()_) y es independiente de cómo se implementa el comportamiento. Mantiene una referencia (state) a su Stateobjeto actual.
+> **Context:** Se refiere a la interfaz **State** para realizar un comportamiento específico del estado (_state.operation()_) y es independiente de cómo se implementa el comportamiento. Mantiene una referencia (state) a su Stateobjeto actual.
 
 > **State:** Para todos los estados posibles, define una interfaz común para realizar un comportamiento específico del estado.
 
